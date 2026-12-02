@@ -4,7 +4,7 @@
 
 - Ran `./scripts/run_daily_official_check.sh`; the automated result was `NO_SIGNIFICANT_CHANGE` for the live CSV, with six safe `last_checked` refreshes, 20 aging/manual-review rows, four source fetch failures, and weak DearPlayers version signals (`5.5`, `6.3`, `3.0`).
 - Manual official-source review found the official Version 3.8 Phase I Convene notice at `https://wutheringwaves.kurogames.com/en/main/news/detail/5754`, published November 11, 2026. It confirms Sigrika and Qiuyuan plus Solsworn Ciphers and Emerald Sentence through December 3, 2026 at 09:59 server time.
-- Added two confirmed Version 3.8 Phase I rows to `data/banner-data.csv` and exactly one normalized news item to `data/news.json`. Rebuilt successfully with `python3 scripts/run_banner_update_cycle.py`, passed `python3 scripts/verify_site_build.py` and `git diff --check`. Only release-specific files were staged; pre-existing generated pages, daily-check artifacts, and Python cache remain unstaged noise pending review.
+- Added two confirmed Version 3.8 Phase I rows to `data/banner-data.csv` and exactly one normalized news item to `data/news.json`. Rebuilt successfully with `python3 scripts/run_banner_update_cycle.py`, passed `python3 scripts/verify_site_build.py` and `git diff --check`, committed as `0654cd6`, and pushed to `origin/main`. Production `curl -I -L` checks for the new detail page, Phase I history page, sitemap, current banner, and next banner were blocked by local DNS resolution failure for `wuwabanners.net`; freshness remains unverified. Pre-existing generated pages, daily-check artifacts, and Python cache remain unstaged noise.
 
 ## 2026-11-08 Daily Official Check
 
