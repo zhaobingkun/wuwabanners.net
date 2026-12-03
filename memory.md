@@ -1,5 +1,11 @@
 # Project Memory
 
+## 2026-12-03 Daily Official Check
+
+- Ran `./scripts/run_daily_official_check.sh`; the automated result was `NO_SIGNIFICANT_CHANGE`, with six safe `last_checked` refreshes, 22 aging/manual-review rows, four source fetch failures, and weak DearPlayers version signals (`5.5`, `6.3`, `3.0`).
+- The confirmed Version 3.8 Phase I end time became effective today. Manual official-source review found the official Version 3.8 Phase II notice at `https://wutheringwaves.kurogames.com/en/main/news/detail/5830`, published December 2, 2026. It confirms Yangyang: Xuanling, Suisui, Hiyuki, Azure Oath, Firstlight's Herald, and Frostburn from December 3 at 10:00 through December 21 at 11:59 server time.
+- Added two confirmed Version 3.8 Phase II rows to `data/banner-data.csv` and exactly one normalized news item to `data/news.json`. Rebuilt successfully with `python3 scripts/run_banner_update_cycle.py`, passed `python3 scripts/verify_site_build.py` and `git diff --check`. Publishing is pending git write permission; checker artifacts, candidate data, pre-existing generated noise, and Python cache remain excluded.
+
 ## 2026-12-02 Daily Official Check
 
 - Ran `./scripts/run_daily_official_check.sh`; the automated result was `NO_SIGNIFICANT_CHANGE` for the live CSV, with six safe `last_checked` refreshes, 20 aging/manual-review rows, four source fetch failures, and weak DearPlayers version signals (`5.5`, `6.3`, `3.0`).
